@@ -1,0 +1,216 @@
+@font-face {
+    font-family: 'a';
+    src: url(./sf-pro-display_semibold.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: a;
+     color: rgb(136, 134, 134);
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#p1{
+    height: 102%;
+    width: 100%;
+    background-color: black;
+}
+#p1 video{
+     position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    height: 670px;
+}
+#p1 p{
+    color: rgb(136, 134, 134);
+    position: absolute;
+    top: 87%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 63%;
+    font-size: 30px;
+    text-align: center;
+}
+#p2{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    position: relative;
+}
+#p2 #b2{
+    padding: 17px 38px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px; position: absolute;
+    top: 7%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 16px;
+    cursor: pointer;
+}
+#p2 #b2:hover{
+background-color: white;
+color: black;
+}
+#p2 img{
+     position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+}
+#p2 #a1{
+      position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+    width: 47%;
+    font-size: 25px;
+    text-align: center;
+}
+#p2 #a2{
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+    width: 26%;
+    font-size: 15px;
+    text-align: center;
+}
+#p2 #b3
+{
+      padding: 17px 38px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px; position: absolute;
+    top: 92%;
+    left: 43%;
+    transform: translate(-50%,-50%);
+    font-size: 16px;
+    cursor: pointer;
+}
+#p2 #b4
+{
+      padding: 17px 38px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px; position: absolute;
+    top: 92%;
+    left: 56%;
+    transform: translate(-50%,-50%);
+    font-size: 16px;
+    cursor: pointer;
+}
+#p2 #b3:hover{
+background-color: white;
+color: black;}
+#p2 #b4:hover{
+background-color: white;
+color: black;}
+#p3{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    position: relative;
+}
+#p3 img{
+    position: absolute;
+      top: 60%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 85%;  
+}
+#p4{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(rgb(189, 188, 188),white);
+    position: relative;
+}
+#p4 img{
+      position: absolute;
+      top: 20%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#p4 #b1{
+      position: absolute;
+      top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 25px;
+    width: 700px;
+    text-align: center;
+}
+#p4 #b2{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+    width: 26%;
+    font-size: 18px;
+    text-align: center;
+}
+#p4 #b3
+{
+      padding: 17px 38px;
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    border-radius: 50px; position: absolute;
+    top: 70%;
+    left: 43%;
+    transform: translate(-50%,-50%);
+    font-size: 16px;
+    cursor: pointer;
+}
+#p4 #b4
+{
+      padding: 17px 38px;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50px; position: absolute;
+    top: 70%;
+    left: 56%;
+    transform: translate(-50%,-50%);
+    font-size: 16px;
+    cursor: pointer;
+}
+#p4 #b3:hover{
+background-color: black;
+color: white;}
+#p4 #b4:hover{
+background-color: rgb(0, 0, 0);
+color: rgb(255, 255, 255);}
+#p5{
+    height: 120%;
+    width: 100%;
+    background-color: white;
+    position: relative;
+}
+#p5 img{
+      position: absolute;
+      top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#p6{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    position: relative;
+}
+#p6 #x1{
+      position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+    font-size: 60px;
+    text-align: center;
+}
